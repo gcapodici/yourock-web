@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modelos · YouRock</title>
+  <meta name="description" content="Todos los modelos de camisetas sublimadas de YouRock. Elegí uno, pasanos el código y lo adaptamos a los colores y el escudo de tu equipo.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Big+Shoulders+Display:wght@900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="wordmark" aria-label="YouRock, inicio">You<span>Rock</span></a>
+      <nav class="nav" id="site-nav" aria-label="Principal">
+        <a href="modelos.html" aria-current="page">Modelos</a>
+        <a href="index.html#como">Cómo trabajamos</a>
+        <a href="index.html#talles">Talles</a>
+        <a href="index.html#preguntas">Preguntas</a>
+        <a href="https://www.instagram.com/yourock.sl/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <a class="btn btn-small" data-whatsapp="Hola! Quería consultar por camisetas para mi equipo.">WhatsApp</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="block catalog">
+      <div class="container">
+        <div class="block-head">
+          <h1>Modelos</h1>
+          <p>Todos se adaptan a los colores y el escudo de tu equipo. Pasanos el código del modelo y lo armamos para vos.</p>
+        </div>
+        <div class="catalog-tools">
+          <div class="filters" id="filters" role="group" aria-label="Filtrar modelos"></div>
+          <label class="search">
+            <span class="visually-hidden">Buscar por nombre o código</span>
+            <input type="search" id="search" placeholder="Buscar: nombre o YR-045" autocomplete="off">
+          </label>
+        </div>
+        <ul class="kit-wall" id="kit-wall"></ul>
+        <div class="load-more">
+          <p id="result-count" aria-live="polite"></p>
+          <button type="button" class="btn" id="load-more" hidden>Ver más modelos</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="block block-ink closing">
+      <div class="container closing-inner">
+        <h2>¿No encontrás el que buscás?</h2>
+        <p>Mandanos tu idea o una foto de referencia y la diseñamos con vos.</p>
+        <div class="closing-actions">
+          <a class="btn btn-accent" data-whatsapp="Hola! Tengo una idea para las camisetas de mi equipo.">Escribir por WhatsApp</a>
+          <a class="link-light" href="https://www.instagram.com/yourock.sl/" target="_blank" rel="noopener">Instagram @yourock.sl</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="wordmark wordmark-small">You<span>Rock</span></span>
+      <a class="footer-ig" href="https://www.instagram.com/yourock.sl/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>@yourock.sl</a>
+      <span>Camisetas sublimadas para equipos. © 2027</span>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-whatsapp="Hola! Quería consultar por camisetas para mi equipo." aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
