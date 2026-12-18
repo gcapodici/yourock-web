@@ -1,0 +1,1757 @@
+{
+  "_help": "id = unique reference code (YR-001...). featured = shown on the home page (keep it around 8). image = front mockup. category must be one of 'categories'. pattern (optional) = flat design without numbers; when present the hero lets people print surname and number on the back (ink = lettering color).",
+  "categories": [
+    "Originales",
+    "Diseños de fútbol"
+  ],
+  "models": [
+    {
+      "id": "YR-001",
+      "name": "Vértice 01",
+      "family": "Vértice",
+      "description": "Familia Vértice",
+      "category": "Originales",
+      "image": "assets/img/models/yr-001.jpg"
+    },
+    {
+      "id": "YR-002",
+      "name": "Vértice 02",
+      "family": "Vértice",
+      "description": "Familia Vértice",
+      "category": "Originales",
+      "image": "assets/img/models/yr-002.jpg"
+    },
+    {
+      "id": "YR-003",
+      "name": "Vértice 03",
+      "family": "Vértice",
+      "description": "Familia Vértice",
+      "category": "Originales",
+      "featured": true,
+      "image": "assets/img/models/yr-003.jpg"
+    },
+    {
+      "id": "YR-004",
+      "name": "Vértice 04",
+      "family": "Vértice",
+      "description": "Familia Vértice",
+      "category": "Originales",
+      "image": "assets/img/models/yr-004.jpg"
+    },
+    {
+      "id": "YR-005",
+      "name": "Vértice 05",
+      "family": "Vértice",
+      "description": "Familia Vértice",
+      "category": "Originales",
+      "image": "assets/img/models/yr-005.jpg"
+    },
+    {
+      "id": "YR-006",
+      "name": "Diagonal 01",
+      "family": "Diagonal",
+      "description": "Familia Diagonal",
+      "category": "Originales",
+      "image": "assets/img/models/yr-006.jpg"
+    },
+    {
+      "id": "YR-007",
+      "name": "Diagonal 02",
+      "family": "Diagonal",
+      "description": "Familia Diagonal",
+      "category": "Originales",
+      "image": "assets/img/models/yr-007.jpg"
+    },
+    {
+      "id": "YR-008",
+      "name": "Diagonal 03",
+      "family": "Diagonal",
+      "description": "Familia Diagonal",
+      "category": "Originales",
+      "image": "assets/img/models/yr-008.jpg"
+    },
+    {
+      "id": "YR-009",
+      "name": "Diagonal 04",
+      "family": "Diagonal",
+      "description": "Familia Diagonal",
+      "category": "Originales",
+      "image": "assets/img/models/yr-009.jpg"
+    },
+    {
+      "id": "YR-010",
+      "name": "Diagonal 05",
+      "family": "Diagonal",
+      "description": "Familia Diagonal",
+      "category": "Originales",
+      "image": "assets/img/models/yr-010.jpg"
+    },
+    {
+      "id": "YR-011",
+      "name": "Filo 01",
+      "family": "Filo",
+      "description": "Familia Filo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-011.jpg"
+    },
+    {
+      "id": "YR-012",
+      "name": "Filo 02",
+      "family": "Filo",
+      "description": "Familia Filo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-012.jpg"
+    },
+    {
+      "id": "YR-013",
+      "name": "Filo 03",
+      "family": "Filo",
+      "description": "Familia Filo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-013.jpg"
+    },
+    {
+      "id": "YR-014",
+      "name": "Filo 04",
+      "family": "Filo",
+      "description": "Familia Filo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-014.jpg"
+    },
+    {
+      "id": "YR-015",
+      "name": "Filo 05",
+      "family": "Filo",
+      "description": "Familia Filo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-015.jpg"
+    },
+    {
+      "id": "YR-016",
+      "name": "Tridente 01",
+      "family": "Tridente",
+      "description": "Familia Tridente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-016.jpg"
+    },
+    {
+      "id": "YR-017",
+      "name": "Tridente 02",
+      "family": "Tridente",
+      "description": "Familia Tridente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-017.jpg"
+    },
+    {
+      "id": "YR-018",
+      "name": "Tridente 03",
+      "family": "Tridente",
+      "description": "Familia Tridente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-018.jpg"
+    },
+    {
+      "id": "YR-019",
+      "name": "Tridente 04",
+      "family": "Tridente",
+      "description": "Familia Tridente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-019.jpg"
+    },
+    {
+      "id": "YR-020",
+      "name": "Tridente 05",
+      "family": "Tridente",
+      "description": "Familia Tridente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-020.jpg"
+    },
+    {
+      "id": "YR-021",
+      "name": "Eclipse 01",
+      "family": "Eclipse",
+      "description": "Familia Eclipse",
+      "category": "Originales",
+      "featured": true,
+      "image": "assets/img/models/yr-021.jpg"
+    },
+    {
+      "id": "YR-022",
+      "name": "Eclipse 02",
+      "family": "Eclipse",
+      "description": "Familia Eclipse",
+      "category": "Originales",
+      "image": "assets/img/models/yr-022.jpg"
+    },
+    {
+      "id": "YR-023",
+      "name": "Eclipse 03",
+      "family": "Eclipse",
+      "description": "Familia Eclipse",
+      "category": "Originales",
+      "image": "assets/img/models/yr-023.jpg"
+    },
+    {
+      "id": "YR-024",
+      "name": "Eclipse 04",
+      "family": "Eclipse",
+      "description": "Familia Eclipse",
+      "category": "Originales",
+      "image": "assets/img/models/yr-024.jpg"
+    },
+    {
+      "id": "YR-025",
+      "name": "Eclipse 05",
+      "family": "Eclipse",
+      "description": "Familia Eclipse",
+      "category": "Originales",
+      "image": "assets/img/models/yr-025.jpg"
+    },
+    {
+      "id": "YR-026",
+      "name": "Relámpago 01",
+      "family": "Relámpago",
+      "description": "Familia Relámpago",
+      "category": "Originales",
+      "image": "assets/img/models/yr-026.jpg"
+    },
+    {
+      "id": "YR-027",
+      "name": "Relámpago 02",
+      "family": "Relámpago",
+      "description": "Familia Relámpago",
+      "category": "Originales",
+      "image": "assets/img/models/yr-027.jpg"
+    },
+    {
+      "id": "YR-028",
+      "name": "Relámpago 03",
+      "family": "Relámpago",
+      "description": "Familia Relámpago",
+      "category": "Originales",
+      "image": "assets/img/models/yr-028.jpg"
+    },
+    {
+      "id": "YR-029",
+      "name": "Relámpago 04",
+      "family": "Relámpago",
+      "description": "Familia Relámpago",
+      "category": "Originales",
+      "image": "assets/img/models/yr-029.jpg"
+    },
+    {
+      "id": "YR-030",
+      "name": "Relámpago 05",
+      "family": "Relámpago",
+      "description": "Familia Relámpago",
+      "category": "Originales",
+      "image": "assets/img/models/yr-030.jpg"
+    },
+    {
+      "id": "YR-031",
+      "name": "Cascada 01",
+      "family": "Cascada",
+      "description": "Familia Cascada",
+      "category": "Originales",
+      "image": "assets/img/models/yr-031.jpg"
+    },
+    {
+      "id": "YR-032",
+      "name": "Cascada 02",
+      "family": "Cascada",
+      "description": "Familia Cascada",
+      "category": "Originales",
+      "image": "assets/img/models/yr-032.jpg"
+    },
+    {
+      "id": "YR-033",
+      "name": "Cascada 03",
+      "family": "Cascada",
+      "description": "Familia Cascada",
+      "category": "Originales",
+      "image": "assets/img/models/yr-033.jpg"
+    },
+    {
+      "id": "YR-034",
+      "name": "Cascada 04",
+      "family": "Cascada",
+      "description": "Familia Cascada",
+      "category": "Originales",
+      "image": "assets/img/models/yr-034.jpg"
+    },
+    {
+      "id": "YR-035",
+      "name": "Cascada 05",
+      "family": "Cascada",
+      "description": "Familia Cascada",
+      "category": "Originales",
+      "image": "assets/img/models/yr-035.jpg"
+    },
+    {
+      "id": "YR-036",
+      "name": "Doble corte 01",
+      "family": "Doble corte",
+      "description": "Familia Doble corte",
+      "category": "Originales",
+      "image": "assets/img/models/yr-036.jpg"
+    },
+    {
+      "id": "YR-037",
+      "name": "Doble corte 02",
+      "family": "Doble corte",
+      "description": "Familia Doble corte",
+      "category": "Originales",
+      "image": "assets/img/models/yr-037.jpg"
+    },
+    {
+      "id": "YR-038",
+      "name": "Doble corte 03",
+      "family": "Doble corte",
+      "description": "Familia Doble corte",
+      "category": "Originales",
+      "image": "assets/img/models/yr-038.jpg"
+    },
+    {
+      "id": "YR-039",
+      "name": "Doble corte 04",
+      "family": "Doble corte",
+      "description": "Familia Doble corte",
+      "category": "Originales",
+      "image": "assets/img/models/yr-039.jpg"
+    },
+    {
+      "id": "YR-040",
+      "name": "Doble corte 05",
+      "family": "Doble corte",
+      "description": "Familia Doble corte",
+      "category": "Originales",
+      "image": "assets/img/models/yr-040.jpg"
+    },
+    {
+      "id": "YR-041",
+      "name": "Órbita 01",
+      "family": "Órbita",
+      "description": "Familia Órbita",
+      "category": "Originales",
+      "image": "assets/img/models/yr-041.jpg"
+    },
+    {
+      "id": "YR-042",
+      "name": "Órbita 02",
+      "family": "Órbita",
+      "description": "Familia Órbita",
+      "category": "Originales",
+      "image": "assets/img/models/yr-042.jpg"
+    },
+    {
+      "id": "YR-043",
+      "name": "Órbita 03",
+      "family": "Órbita",
+      "description": "Familia Órbita",
+      "category": "Originales",
+      "image": "assets/img/models/yr-043.jpg"
+    },
+    {
+      "id": "YR-044",
+      "name": "Órbita 04",
+      "family": "Órbita",
+      "description": "Familia Órbita",
+      "category": "Originales",
+      "image": "assets/img/models/yr-044.jpg"
+    },
+    {
+      "id": "YR-045",
+      "name": "Órbita 05",
+      "family": "Órbita",
+      "description": "Familia Órbita",
+      "category": "Originales",
+      "image": "assets/img/models/yr-045.jpg"
+    },
+    {
+      "id": "YR-046",
+      "name": "Marea 01",
+      "family": "Marea",
+      "description": "Familia Marea",
+      "category": "Originales",
+      "image": "assets/img/models/yr-046.jpg"
+    },
+    {
+      "id": "YR-047",
+      "name": "Marea 02",
+      "family": "Marea",
+      "description": "Familia Marea",
+      "category": "Originales",
+      "image": "assets/img/models/yr-047.jpg"
+    },
+    {
+      "id": "YR-048",
+      "name": "Marea 03",
+      "family": "Marea",
+      "description": "Familia Marea",
+      "category": "Originales",
+      "image": "assets/img/models/yr-048.jpg"
+    },
+    {
+      "id": "YR-049",
+      "name": "Marea 04",
+      "family": "Marea",
+      "description": "Familia Marea",
+      "category": "Originales",
+      "image": "assets/img/models/yr-049.jpg"
+    },
+    {
+      "id": "YR-050",
+      "name": "Marea 05",
+      "family": "Marea",
+      "description": "Familia Marea",
+      "category": "Originales",
+      "image": "assets/img/models/yr-050.jpg"
+    },
+    {
+      "id": "YR-051",
+      "name": "Pulso 01",
+      "family": "Pulso",
+      "description": "Familia Pulso",
+      "category": "Originales",
+      "image": "assets/img/models/yr-051.jpg"
+    },
+    {
+      "id": "YR-052",
+      "name": "Pulso 02",
+      "family": "Pulso",
+      "description": "Familia Pulso",
+      "category": "Originales",
+      "image": "assets/img/models/yr-052.jpg"
+    },
+    {
+      "id": "YR-053",
+      "name": "Pulso 03",
+      "family": "Pulso",
+      "description": "Familia Pulso",
+      "category": "Originales",
+      "image": "assets/img/models/yr-053.jpg"
+    },
+    {
+      "id": "YR-054",
+      "name": "Pulso 04",
+      "family": "Pulso",
+      "description": "Familia Pulso",
+      "category": "Originales",
+      "image": "assets/img/models/yr-054.jpg"
+    },
+    {
+      "id": "YR-055",
+      "name": "Pulso 05",
+      "family": "Pulso",
+      "description": "Familia Pulso",
+      "category": "Originales",
+      "image": "assets/img/models/yr-055.jpg"
+    },
+    {
+      "id": "YR-056",
+      "name": "Corriente 01",
+      "family": "Corriente",
+      "description": "Familia Corriente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-056.jpg"
+    },
+    {
+      "id": "YR-057",
+      "name": "Corriente 02",
+      "family": "Corriente",
+      "description": "Familia Corriente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-057.jpg"
+    },
+    {
+      "id": "YR-058",
+      "name": "Corriente 03",
+      "family": "Corriente",
+      "description": "Familia Corriente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-058.jpg"
+    },
+    {
+      "id": "YR-059",
+      "name": "Corriente 04",
+      "family": "Corriente",
+      "description": "Familia Corriente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-059.jpg"
+    },
+    {
+      "id": "YR-060",
+      "name": "Corriente 05",
+      "family": "Corriente",
+      "description": "Familia Corriente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-060.jpg"
+    },
+    {
+      "id": "YR-061",
+      "name": "Vórtice 01",
+      "family": "Vórtice",
+      "description": "Familia Vórtice",
+      "category": "Originales",
+      "image": "assets/img/models/yr-061.jpg"
+    },
+    {
+      "id": "YR-062",
+      "name": "Vórtice 02",
+      "family": "Vórtice",
+      "description": "Familia Vórtice",
+      "category": "Originales",
+      "image": "assets/img/models/yr-062.jpg"
+    },
+    {
+      "id": "YR-063",
+      "name": "Vórtice 03",
+      "family": "Vórtice",
+      "description": "Familia Vórtice",
+      "category": "Originales",
+      "image": "assets/img/models/yr-063.jpg"
+    },
+    {
+      "id": "YR-064",
+      "name": "Vórtice 04",
+      "family": "Vórtice",
+      "description": "Familia Vórtice",
+      "category": "Originales",
+      "image": "assets/img/models/yr-064.jpg"
+    },
+    {
+      "id": "YR-065",
+      "name": "Vórtice 05",
+      "family": "Vórtice",
+      "description": "Familia Vórtice",
+      "category": "Originales",
+      "image": "assets/img/models/yr-065.jpg"
+    },
+    {
+      "id": "YR-066",
+      "name": "Ala 01",
+      "family": "Ala",
+      "description": "Familia Ala",
+      "category": "Originales",
+      "image": "assets/img/models/yr-066.jpg"
+    },
+    {
+      "id": "YR-067",
+      "name": "Ala 02",
+      "family": "Ala",
+      "description": "Familia Ala",
+      "category": "Originales",
+      "image": "assets/img/models/yr-067.jpg"
+    },
+    {
+      "id": "YR-068",
+      "name": "Ala 03",
+      "family": "Ala",
+      "description": "Familia Ala",
+      "category": "Originales",
+      "image": "assets/img/models/yr-068.jpg"
+    },
+    {
+      "id": "YR-069",
+      "name": "Ala 04",
+      "family": "Ala",
+      "description": "Familia Ala",
+      "category": "Originales",
+      "image": "assets/img/models/yr-069.jpg"
+    },
+    {
+      "id": "YR-070",
+      "name": "Ala 05",
+      "family": "Ala",
+      "description": "Familia Ala",
+      "category": "Originales",
+      "image": "assets/img/models/yr-070.jpg"
+    },
+    {
+      "id": "YR-071",
+      "name": "Horizonte 01",
+      "family": "Horizonte",
+      "description": "Familia Horizonte",
+      "category": "Originales",
+      "image": "assets/img/models/yr-071.jpg"
+    },
+    {
+      "id": "YR-072",
+      "name": "Horizonte 02",
+      "family": "Horizonte",
+      "description": "Familia Horizonte",
+      "category": "Originales",
+      "image": "assets/img/models/yr-072.jpg"
+    },
+    {
+      "id": "YR-073",
+      "name": "Horizonte 03",
+      "family": "Horizonte",
+      "description": "Familia Horizonte",
+      "category": "Originales",
+      "image": "assets/img/models/yr-073.jpg"
+    },
+    {
+      "id": "YR-074",
+      "name": "Horizonte 04",
+      "family": "Horizonte",
+      "description": "Familia Horizonte",
+      "category": "Originales",
+      "image": "assets/img/models/yr-074.jpg"
+    },
+    {
+      "id": "YR-075",
+      "name": "Horizonte 05",
+      "family": "Horizonte",
+      "description": "Familia Horizonte",
+      "category": "Originales",
+      "image": "assets/img/models/yr-075.jpg"
+    },
+    {
+      "id": "YR-076",
+      "name": "Estela 01",
+      "family": "Estela",
+      "description": "Familia Estela",
+      "category": "Originales",
+      "image": "assets/img/models/yr-076.jpg"
+    },
+    {
+      "id": "YR-077",
+      "name": "Estela 02",
+      "family": "Estela",
+      "description": "Familia Estela",
+      "category": "Originales",
+      "image": "assets/img/models/yr-077.jpg"
+    },
+    {
+      "id": "YR-078",
+      "name": "Estela 03",
+      "family": "Estela",
+      "description": "Familia Estela",
+      "category": "Originales",
+      "image": "assets/img/models/yr-078.jpg"
+    },
+    {
+      "id": "YR-079",
+      "name": "Estela 04",
+      "family": "Estela",
+      "description": "Familia Estela",
+      "category": "Originales",
+      "image": "assets/img/models/yr-079.jpg"
+    },
+    {
+      "id": "YR-080",
+      "name": "Estela 05",
+      "family": "Estela",
+      "description": "Familia Estela",
+      "category": "Originales",
+      "image": "assets/img/models/yr-080.jpg"
+    },
+    {
+      "id": "YR-081",
+      "name": "Vector 01",
+      "family": "Vector",
+      "description": "Familia Vector",
+      "category": "Originales",
+      "image": "assets/img/models/yr-081.jpg"
+    },
+    {
+      "id": "YR-082",
+      "name": "Vector 02",
+      "family": "Vector",
+      "description": "Familia Vector",
+      "category": "Originales",
+      "image": "assets/img/models/yr-082.jpg"
+    },
+    {
+      "id": "YR-083",
+      "name": "Vector 03",
+      "family": "Vector",
+      "description": "Familia Vector",
+      "category": "Originales",
+      "image": "assets/img/models/yr-083.jpg"
+    },
+    {
+      "id": "YR-084",
+      "name": "Vector 04",
+      "family": "Vector",
+      "description": "Familia Vector",
+      "category": "Originales",
+      "image": "assets/img/models/yr-084.jpg"
+    },
+    {
+      "id": "YR-085",
+      "name": "Vector 05",
+      "family": "Vector",
+      "description": "Familia Vector",
+      "category": "Originales",
+      "image": "assets/img/models/yr-085.jpg"
+    },
+    {
+      "id": "YR-086",
+      "name": "Prisma 01",
+      "family": "Prisma",
+      "description": "Familia Prisma",
+      "category": "Originales",
+      "image": "assets/img/models/yr-086.jpg"
+    },
+    {
+      "id": "YR-087",
+      "name": "Prisma 02",
+      "family": "Prisma",
+      "description": "Familia Prisma",
+      "category": "Originales",
+      "image": "assets/img/models/yr-087.jpg"
+    },
+    {
+      "id": "YR-088",
+      "name": "Prisma 03",
+      "family": "Prisma",
+      "description": "Familia Prisma",
+      "category": "Originales",
+      "image": "assets/img/models/yr-088.jpg"
+    },
+    {
+      "id": "YR-089",
+      "name": "Prisma 04",
+      "family": "Prisma",
+      "description": "Familia Prisma",
+      "category": "Originales",
+      "image": "assets/img/models/yr-089.jpg"
+    },
+    {
+      "id": "YR-090",
+      "name": "Prisma 05",
+      "family": "Prisma",
+      "description": "Familia Prisma",
+      "category": "Originales",
+      "image": "assets/img/models/yr-090.jpg"
+    },
+    {
+      "id": "YR-091",
+      "name": "Cristal 01",
+      "family": "Cristal",
+      "description": "Familia Cristal",
+      "category": "Originales",
+      "featured": true,
+      "image": "assets/img/models/yr-091.jpg"
+    },
+    {
+      "id": "YR-092",
+      "name": "Cristal 02",
+      "family": "Cristal",
+      "description": "Familia Cristal",
+      "category": "Originales",
+      "image": "assets/img/models/yr-092.jpg"
+    },
+    {
+      "id": "YR-093",
+      "name": "Cristal 03",
+      "family": "Cristal",
+      "description": "Familia Cristal",
+      "category": "Originales",
+      "image": "assets/img/models/yr-093.jpg"
+    },
+    {
+      "id": "YR-094",
+      "name": "Cristal 04",
+      "family": "Cristal",
+      "description": "Familia Cristal",
+      "category": "Originales",
+      "image": "assets/img/models/yr-094.jpg"
+    },
+    {
+      "id": "YR-095",
+      "name": "Cristal 05",
+      "family": "Cristal",
+      "description": "Familia Cristal",
+      "category": "Originales",
+      "image": "assets/img/models/yr-095.jpg"
+    },
+    {
+      "id": "YR-096",
+      "name": "Faceta 01",
+      "family": "Faceta",
+      "description": "Familia Faceta",
+      "category": "Originales",
+      "image": "assets/img/models/yr-096.jpg"
+    },
+    {
+      "id": "YR-097",
+      "name": "Faceta 02",
+      "family": "Faceta",
+      "description": "Familia Faceta",
+      "category": "Originales",
+      "image": "assets/img/models/yr-097.jpg"
+    },
+    {
+      "id": "YR-098",
+      "name": "Faceta 03",
+      "family": "Faceta",
+      "description": "Familia Faceta",
+      "category": "Originales",
+      "image": "assets/img/models/yr-098.jpg"
+    },
+    {
+      "id": "YR-099",
+      "name": "Faceta 04",
+      "family": "Faceta",
+      "description": "Familia Faceta",
+      "category": "Originales",
+      "image": "assets/img/models/yr-099.jpg"
+    },
+    {
+      "id": "YR-100",
+      "name": "Faceta 05",
+      "family": "Faceta",
+      "description": "Familia Faceta",
+      "category": "Originales",
+      "image": "assets/img/models/yr-100.jpg"
+    },
+    {
+      "id": "YR-101",
+      "name": "Mosaico 01",
+      "family": "Mosaico",
+      "description": "Familia Mosaico",
+      "category": "Originales",
+      "image": "assets/img/models/yr-101.jpg"
+    },
+    {
+      "id": "YR-102",
+      "name": "Mosaico 02",
+      "family": "Mosaico",
+      "description": "Familia Mosaico",
+      "category": "Originales",
+      "image": "assets/img/models/yr-102.jpg"
+    },
+    {
+      "id": "YR-103",
+      "name": "Mosaico 03",
+      "family": "Mosaico",
+      "description": "Familia Mosaico",
+      "category": "Originales",
+      "image": "assets/img/models/yr-103.jpg"
+    },
+    {
+      "id": "YR-104",
+      "name": "Mosaico 04",
+      "family": "Mosaico",
+      "description": "Familia Mosaico",
+      "category": "Originales",
+      "image": "assets/img/models/yr-104.jpg"
+    },
+    {
+      "id": "YR-105",
+      "name": "Mosaico 05",
+      "family": "Mosaico",
+      "description": "Familia Mosaico",
+      "category": "Originales",
+      "image": "assets/img/models/yr-105.jpg"
+    },
+    {
+      "id": "YR-106",
+      "name": "Hexa 01",
+      "family": "Hexa",
+      "description": "Familia Hexa",
+      "category": "Originales",
+      "image": "assets/img/models/yr-106.jpg"
+    },
+    {
+      "id": "YR-107",
+      "name": "Hexa 02",
+      "family": "Hexa",
+      "description": "Familia Hexa",
+      "category": "Originales",
+      "image": "assets/img/models/yr-107.jpg"
+    },
+    {
+      "id": "YR-108",
+      "name": "Hexa 03",
+      "family": "Hexa",
+      "description": "Familia Hexa",
+      "category": "Originales",
+      "image": "assets/img/models/yr-108.jpg"
+    },
+    {
+      "id": "YR-109",
+      "name": "Hexa 04",
+      "family": "Hexa",
+      "description": "Familia Hexa",
+      "category": "Originales",
+      "image": "assets/img/models/yr-109.jpg"
+    },
+    {
+      "id": "YR-110",
+      "name": "Hexa 05",
+      "family": "Hexa",
+      "description": "Familia Hexa",
+      "category": "Originales",
+      "image": "assets/img/models/yr-110.jpg"
+    },
+    {
+      "id": "YR-111",
+      "name": "Retícula 01",
+      "family": "Retícula",
+      "description": "Familia Retícula",
+      "category": "Originales",
+      "image": "assets/img/models/yr-111.jpg"
+    },
+    {
+      "id": "YR-112",
+      "name": "Retícula 02",
+      "family": "Retícula",
+      "description": "Familia Retícula",
+      "category": "Originales",
+      "image": "assets/img/models/yr-112.jpg"
+    },
+    {
+      "id": "YR-113",
+      "name": "Retícula 03",
+      "family": "Retícula",
+      "description": "Familia Retícula",
+      "category": "Originales",
+      "image": "assets/img/models/yr-113.jpg"
+    },
+    {
+      "id": "YR-114",
+      "name": "Retícula 04",
+      "family": "Retícula",
+      "description": "Familia Retícula",
+      "category": "Originales",
+      "image": "assets/img/models/yr-114.jpg"
+    },
+    {
+      "id": "YR-115",
+      "name": "Retícula 05",
+      "family": "Retícula",
+      "description": "Familia Retícula",
+      "category": "Originales",
+      "image": "assets/img/models/yr-115.jpg"
+    },
+    {
+      "id": "YR-116",
+      "name": "Rombo 01",
+      "family": "Rombo",
+      "description": "Familia Rombo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-116.jpg"
+    },
+    {
+      "id": "YR-117",
+      "name": "Rombo 02",
+      "family": "Rombo",
+      "description": "Familia Rombo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-117.jpg"
+    },
+    {
+      "id": "YR-118",
+      "name": "Rombo 03",
+      "family": "Rombo",
+      "description": "Familia Rombo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-118.jpg"
+    },
+    {
+      "id": "YR-119",
+      "name": "Rombo 04",
+      "family": "Rombo",
+      "description": "Familia Rombo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-119.jpg"
+    },
+    {
+      "id": "YR-120",
+      "name": "Rombo 05",
+      "family": "Rombo",
+      "description": "Familia Rombo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-120.jpg"
+    },
+    {
+      "id": "YR-121",
+      "name": "Pixel 01",
+      "family": "Pixel",
+      "description": "Familia Pixel",
+      "category": "Originales",
+      "image": "assets/img/models/yr-121.jpg"
+    },
+    {
+      "id": "YR-122",
+      "name": "Pixel 02",
+      "family": "Pixel",
+      "description": "Familia Pixel",
+      "category": "Originales",
+      "image": "assets/img/models/yr-122.jpg"
+    },
+    {
+      "id": "YR-123",
+      "name": "Pixel 03",
+      "family": "Pixel",
+      "description": "Familia Pixel",
+      "category": "Originales",
+      "image": "assets/img/models/yr-123.jpg"
+    },
+    {
+      "id": "YR-124",
+      "name": "Pixel 04",
+      "family": "Pixel",
+      "description": "Familia Pixel",
+      "category": "Originales",
+      "image": "assets/img/models/yr-124.jpg"
+    },
+    {
+      "id": "YR-125",
+      "name": "Pixel 05",
+      "family": "Pixel",
+      "description": "Familia Pixel",
+      "category": "Originales",
+      "image": "assets/img/models/yr-125.jpg"
+    },
+    {
+      "id": "YR-126",
+      "name": "Circuito 01",
+      "family": "Circuito",
+      "description": "Familia Circuito",
+      "category": "Originales",
+      "image": "assets/img/models/yr-126.jpg"
+    },
+    {
+      "id": "YR-127",
+      "name": "Circuito 02",
+      "family": "Circuito",
+      "description": "Familia Circuito",
+      "category": "Originales",
+      "image": "assets/img/models/yr-127.jpg"
+    },
+    {
+      "id": "YR-128",
+      "name": "Circuito 03",
+      "family": "Circuito",
+      "description": "Familia Circuito",
+      "category": "Originales",
+      "image": "assets/img/models/yr-128.jpg"
+    },
+    {
+      "id": "YR-129",
+      "name": "Circuito 04",
+      "family": "Circuito",
+      "description": "Familia Circuito",
+      "category": "Originales",
+      "image": "assets/img/models/yr-129.jpg"
+    },
+    {
+      "id": "YR-130",
+      "name": "Circuito 05",
+      "family": "Circuito",
+      "description": "Familia Circuito",
+      "category": "Originales",
+      "image": "assets/img/models/yr-130.jpg"
+    },
+    {
+      "id": "YR-131",
+      "name": "Ráfaga 01",
+      "family": "Ráfaga",
+      "description": "Familia Ráfaga",
+      "category": "Originales",
+      "image": "assets/img/models/yr-131.jpg"
+    },
+    {
+      "id": "YR-132",
+      "name": "Ráfaga 02",
+      "family": "Ráfaga",
+      "description": "Familia Ráfaga",
+      "category": "Originales",
+      "image": "assets/img/models/yr-132.jpg"
+    },
+    {
+      "id": "YR-133",
+      "name": "Ráfaga 03",
+      "family": "Ráfaga",
+      "description": "Familia Ráfaga",
+      "category": "Originales",
+      "image": "assets/img/models/yr-133.jpg"
+    },
+    {
+      "id": "YR-134",
+      "name": "Ráfaga 04",
+      "family": "Ráfaga",
+      "description": "Familia Ráfaga",
+      "category": "Originales",
+      "image": "assets/img/models/yr-134.jpg"
+    },
+    {
+      "id": "YR-135",
+      "name": "Ráfaga 05",
+      "family": "Ráfaga",
+      "description": "Familia Ráfaga",
+      "category": "Originales",
+      "image": "assets/img/models/yr-135.jpg"
+    },
+    {
+      "id": "YR-136",
+      "name": "Velocidad 01",
+      "family": "Velocidad",
+      "description": "Familia Velocidad",
+      "category": "Originales",
+      "image": "assets/img/models/yr-136.jpg"
+    },
+    {
+      "id": "YR-137",
+      "name": "Velocidad 02",
+      "family": "Velocidad",
+      "description": "Familia Velocidad",
+      "category": "Originales",
+      "image": "assets/img/models/yr-137.jpg"
+    },
+    {
+      "id": "YR-138",
+      "name": "Velocidad 03",
+      "family": "Velocidad",
+      "description": "Familia Velocidad",
+      "category": "Originales",
+      "image": "assets/img/models/yr-138.jpg"
+    },
+    {
+      "id": "YR-139",
+      "name": "Velocidad 04",
+      "family": "Velocidad",
+      "description": "Familia Velocidad",
+      "category": "Originales",
+      "image": "assets/img/models/yr-139.jpg"
+    },
+    {
+      "id": "YR-140",
+      "name": "Velocidad 05",
+      "family": "Velocidad",
+      "description": "Familia Velocidad",
+      "category": "Originales",
+      "image": "assets/img/models/yr-140.jpg"
+    },
+    {
+      "id": "YR-141",
+      "name": "Pista 01",
+      "family": "Pista",
+      "description": "Familia Pista",
+      "category": "Originales",
+      "image": "assets/img/models/yr-141.jpg"
+    },
+    {
+      "id": "YR-142",
+      "name": "Pista 02",
+      "family": "Pista",
+      "description": "Familia Pista",
+      "category": "Originales",
+      "image": "assets/img/models/yr-142.jpg"
+    },
+    {
+      "id": "YR-143",
+      "name": "Pista 03",
+      "family": "Pista",
+      "description": "Familia Pista",
+      "category": "Originales",
+      "image": "assets/img/models/yr-143.jpg"
+    },
+    {
+      "id": "YR-144",
+      "name": "Pista 04",
+      "family": "Pista",
+      "description": "Familia Pista",
+      "category": "Originales",
+      "image": "assets/img/models/yr-144.jpg"
+    },
+    {
+      "id": "YR-145",
+      "name": "Pista 05",
+      "family": "Pista",
+      "description": "Familia Pista",
+      "category": "Originales",
+      "image": "assets/img/models/yr-145.jpg"
+    },
+    {
+      "id": "YR-146",
+      "name": "Ritmo 01",
+      "family": "Ritmo",
+      "description": "Familia Ritmo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-146.jpg"
+    },
+    {
+      "id": "YR-147",
+      "name": "Ritmo 02",
+      "family": "Ritmo",
+      "description": "Familia Ritmo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-147.jpg"
+    },
+    {
+      "id": "YR-148",
+      "name": "Ritmo 03",
+      "family": "Ritmo",
+      "description": "Familia Ritmo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-148.jpg"
+    },
+    {
+      "id": "YR-149",
+      "name": "Ritmo 04",
+      "family": "Ritmo",
+      "description": "Familia Ritmo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-149.jpg"
+    },
+    {
+      "id": "YR-150",
+      "name": "Ritmo 05",
+      "family": "Ritmo",
+      "description": "Familia Ritmo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-150.jpg"
+    },
+    {
+      "id": "YR-151",
+      "name": "Banda 01",
+      "family": "Banda",
+      "description": "Familia Banda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-151.jpg"
+    },
+    {
+      "id": "YR-152",
+      "name": "Banda 02",
+      "family": "Banda",
+      "description": "Familia Banda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-152.jpg"
+    },
+    {
+      "id": "YR-153",
+      "name": "Banda 03",
+      "family": "Banda",
+      "description": "Familia Banda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-153.jpg"
+    },
+    {
+      "id": "YR-154",
+      "name": "Banda 04",
+      "family": "Banda",
+      "description": "Familia Banda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-154.jpg"
+    },
+    {
+      "id": "YR-155",
+      "name": "Banda 05",
+      "family": "Banda",
+      "description": "Familia Banda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-155.jpg"
+    },
+    {
+      "id": "YR-156",
+      "name": "Tradición 01",
+      "family": "Tradición",
+      "description": "Familia Tradición",
+      "category": "Originales",
+      "image": "assets/img/models/yr-156.jpg"
+    },
+    {
+      "id": "YR-157",
+      "name": "Tradición 02",
+      "family": "Tradición",
+      "description": "Familia Tradición",
+      "category": "Originales",
+      "image": "assets/img/models/yr-157.jpg"
+    },
+    {
+      "id": "YR-158",
+      "name": "Tradición 03",
+      "family": "Tradición",
+      "description": "Familia Tradición",
+      "category": "Originales",
+      "image": "assets/img/models/yr-158.jpg"
+    },
+    {
+      "id": "YR-159",
+      "name": "Tradición 04",
+      "family": "Tradición",
+      "description": "Familia Tradición",
+      "category": "Originales",
+      "image": "assets/img/models/yr-159.jpg"
+    },
+    {
+      "id": "YR-160",
+      "name": "Tradición 05",
+      "family": "Tradición",
+      "description": "Familia Tradición",
+      "category": "Originales",
+      "image": "assets/img/models/yr-160.jpg"
+    },
+    {
+      "id": "YR-161",
+      "name": "Franja 01",
+      "family": "Franja",
+      "description": "Familia Franja",
+      "category": "Originales",
+      "featured": true,
+      "image": "assets/img/models/yr-161.jpg"
+    },
+    {
+      "id": "YR-162",
+      "name": "Franja 02",
+      "family": "Franja",
+      "description": "Familia Franja",
+      "category": "Originales",
+      "image": "assets/img/models/yr-162.jpg"
+    },
+    {
+      "id": "YR-163",
+      "name": "Franja 03",
+      "family": "Franja",
+      "description": "Familia Franja",
+      "category": "Originales",
+      "image": "assets/img/models/yr-163.jpg"
+    },
+    {
+      "id": "YR-164",
+      "name": "Franja 04",
+      "family": "Franja",
+      "description": "Familia Franja",
+      "category": "Originales",
+      "image": "assets/img/models/yr-164.jpg"
+    },
+    {
+      "id": "YR-165",
+      "name": "Franja 05",
+      "family": "Franja",
+      "description": "Familia Franja",
+      "category": "Originales",
+      "image": "assets/img/models/yr-165.jpg"
+    },
+    {
+      "id": "YR-166",
+      "name": "Mitad 01",
+      "family": "Mitad",
+      "description": "Familia Mitad",
+      "category": "Originales",
+      "image": "assets/img/models/yr-166.jpg"
+    },
+    {
+      "id": "YR-167",
+      "name": "Mitad 02",
+      "family": "Mitad",
+      "description": "Familia Mitad",
+      "category": "Originales",
+      "image": "assets/img/models/yr-167.jpg"
+    },
+    {
+      "id": "YR-168",
+      "name": "Mitad 03",
+      "family": "Mitad",
+      "description": "Familia Mitad",
+      "category": "Originales",
+      "image": "assets/img/models/yr-168.jpg"
+    },
+    {
+      "id": "YR-169",
+      "name": "Mitad 04",
+      "family": "Mitad",
+      "description": "Familia Mitad",
+      "category": "Originales",
+      "image": "assets/img/models/yr-169.jpg"
+    },
+    {
+      "id": "YR-170",
+      "name": "Mitad 05",
+      "family": "Mitad",
+      "description": "Familia Mitad",
+      "category": "Originales",
+      "image": "assets/img/models/yr-170.jpg"
+    },
+    {
+      "id": "YR-171",
+      "name": "Columna 01",
+      "family": "Columna",
+      "description": "Familia Columna",
+      "category": "Originales",
+      "image": "assets/img/models/yr-171.jpg"
+    },
+    {
+      "id": "YR-172",
+      "name": "Columna 02",
+      "family": "Columna",
+      "description": "Familia Columna",
+      "category": "Originales",
+      "image": "assets/img/models/yr-172.jpg"
+    },
+    {
+      "id": "YR-173",
+      "name": "Columna 03",
+      "family": "Columna",
+      "description": "Familia Columna",
+      "category": "Originales",
+      "image": "assets/img/models/yr-173.jpg"
+    },
+    {
+      "id": "YR-174",
+      "name": "Columna 04",
+      "family": "Columna",
+      "description": "Familia Columna",
+      "category": "Originales",
+      "image": "assets/img/models/yr-174.jpg"
+    },
+    {
+      "id": "YR-175",
+      "name": "Columna 05",
+      "family": "Columna",
+      "description": "Familia Columna",
+      "category": "Originales",
+      "image": "assets/img/models/yr-175.jpg"
+    },
+    {
+      "id": "YR-176",
+      "name": "Escudo 01",
+      "family": "Escudo",
+      "description": "Familia Escudo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-176.jpg"
+    },
+    {
+      "id": "YR-177",
+      "name": "Escudo 02",
+      "family": "Escudo",
+      "description": "Familia Escudo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-177.jpg"
+    },
+    {
+      "id": "YR-178",
+      "name": "Escudo 03",
+      "family": "Escudo",
+      "description": "Familia Escudo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-178.jpg"
+    },
+    {
+      "id": "YR-179",
+      "name": "Escudo 04",
+      "family": "Escudo",
+      "description": "Familia Escudo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-179.jpg"
+    },
+    {
+      "id": "YR-180",
+      "name": "Escudo 05",
+      "family": "Escudo",
+      "description": "Familia Escudo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-180.jpg"
+    },
+    {
+      "id": "YR-181",
+      "name": "Cumbre 01",
+      "family": "Cumbre",
+      "description": "Familia Cumbre",
+      "category": "Originales",
+      "image": "assets/img/models/yr-181.jpg"
+    },
+    {
+      "id": "YR-182",
+      "name": "Cumbre 02",
+      "family": "Cumbre",
+      "description": "Familia Cumbre",
+      "category": "Originales",
+      "image": "assets/img/models/yr-182.jpg"
+    },
+    {
+      "id": "YR-183",
+      "name": "Cumbre 03",
+      "family": "Cumbre",
+      "description": "Familia Cumbre",
+      "category": "Originales",
+      "image": "assets/img/models/yr-183.jpg"
+    },
+    {
+      "id": "YR-184",
+      "name": "Cumbre 04",
+      "family": "Cumbre",
+      "description": "Familia Cumbre",
+      "category": "Originales",
+      "image": "assets/img/models/yr-184.jpg"
+    },
+    {
+      "id": "YR-185",
+      "name": "Cumbre 05",
+      "family": "Cumbre",
+      "description": "Familia Cumbre",
+      "category": "Originales",
+      "image": "assets/img/models/yr-185.jpg"
+    },
+    {
+      "id": "YR-186",
+      "name": "Topografía 01",
+      "family": "Topografía",
+      "description": "Familia Topografía",
+      "category": "Originales",
+      "image": "assets/img/models/yr-186.jpg"
+    },
+    {
+      "id": "YR-187",
+      "name": "Topografía 02",
+      "family": "Topografía",
+      "description": "Familia Topografía",
+      "category": "Originales",
+      "image": "assets/img/models/yr-187.jpg"
+    },
+    {
+      "id": "YR-188",
+      "name": "Topografía 03",
+      "family": "Topografía",
+      "description": "Familia Topografía",
+      "category": "Originales",
+      "image": "assets/img/models/yr-188.jpg"
+    },
+    {
+      "id": "YR-189",
+      "name": "Topografía 04",
+      "family": "Topografía",
+      "description": "Familia Topografía",
+      "category": "Originales",
+      "image": "assets/img/models/yr-189.jpg"
+    },
+    {
+      "id": "YR-190",
+      "name": "Topografía 05",
+      "family": "Topografía",
+      "description": "Familia Topografía",
+      "category": "Originales",
+      "image": "assets/img/models/yr-190.jpg"
+    },
+    {
+      "id": "YR-191",
+      "name": "Onda 01",
+      "family": "Onda",
+      "description": "Familia Onda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-191.jpg"
+    },
+    {
+      "id": "YR-192",
+      "name": "Onda 02",
+      "family": "Onda",
+      "description": "Familia Onda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-192.jpg"
+    },
+    {
+      "id": "YR-193",
+      "name": "Onda 03",
+      "family": "Onda",
+      "description": "Familia Onda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-193.jpg"
+    },
+    {
+      "id": "YR-194",
+      "name": "Onda 04",
+      "family": "Onda",
+      "description": "Familia Onda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-194.jpg"
+    },
+    {
+      "id": "YR-195",
+      "name": "Onda 05",
+      "family": "Onda",
+      "description": "Familia Onda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-195.jpg"
+    },
+    {
+      "id": "YR-196",
+      "name": "Gradiente 01",
+      "family": "Gradiente",
+      "description": "Familia Gradiente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-196.jpg"
+    },
+    {
+      "id": "YR-197",
+      "name": "Gradiente 02",
+      "family": "Gradiente",
+      "description": "Familia Gradiente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-197.jpg"
+    },
+    {
+      "id": "YR-198",
+      "name": "Gradiente 03",
+      "family": "Gradiente",
+      "description": "Familia Gradiente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-198.jpg"
+    },
+    {
+      "id": "YR-199",
+      "name": "Gradiente 04",
+      "family": "Gradiente",
+      "description": "Familia Gradiente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-199.jpg"
+    },
+    {
+      "id": "YR-200",
+      "name": "Gradiente 05",
+      "family": "Gradiente",
+      "description": "Familia Gradiente",
+      "category": "Originales",
+      "image": "assets/img/models/yr-200.jpg"
+    },
+    {
+      "id": "YR-201",
+      "name": "Tribuna",
+      "description": "Bastones azul noche y celeste eléctrico",
+      "category": "Originales",
+      "featured": true,
+      "image": "assets/img/models/yr-201.png"
+    },
+    {
+      "id": "YR-202",
+      "name": "Arenas",
+      "description": "Banda bordó sobre marfil, con ribete cobre",
+      "category": "Originales",
+      "featured": true,
+      "image": "assets/img/models/yr-202.png"
+    },
+    {
+      "id": "YR-203",
+      "name": "Pulmón",
+      "description": "Pecho rojo con una doble V oscura",
+      "category": "Originales",
+      "image": "assets/img/models/yr-203.png"
+    },
+    {
+      "id": "YR-204",
+      "name": "Tifón",
+      "description": "Franjas horizontales en verde mineral",
+      "category": "Originales",
+      "image": "assets/img/models/yr-204.png"
+    },
+    {
+      "id": "YR-205",
+      "name": "Cobre",
+      "description": "Curvas de relieve sobre tierra quemada",
+      "category": "Originales",
+      "image": "assets/img/models/yr-205.png"
+    },
+    {
+      "id": "YR-206",
+      "name": "Nival",
+      "description": "Facetas glaciales sobre blanco frío",
+      "category": "Originales",
+      "featured": true,
+      "image": "assets/img/models/yr-206.png"
+    },
+    {
+      "id": "YR-207",
+      "name": "Pique",
+      "description": "Trazos lima sobre negro grafito",
+      "category": "Originales",
+      "image": "assets/img/models/yr-207.png"
+    },
+    {
+      "id": "YR-208",
+      "name": "Damero",
+      "description": "Cuadrícula granate con trama al bies",
+      "category": "Originales",
+      "image": "assets/img/models/yr-208.png"
+    },
+    {
+      "id": "YR-209",
+      "name": "Nocturna",
+      "description": "Arcos violeta con costados carbón",
+      "category": "Originales",
+      "image": "assets/img/models/yr-209.png"
+    },
+    {
+      "id": "YR-210",
+      "name": "Ocaso",
+      "description": "Bandas del fucsia al naranja fuego",
+      "category": "Originales",
+      "image": "assets/img/models/yr-210.png"
+    },
+    {
+      "id": "YR-211",
+      "name": "Colmena",
+      "description": "Escamas hexagonales en petróleo y esmeralda",
+      "category": "Originales",
+      "image": "assets/img/models/yr-211.png"
+    },
+    {
+      "id": "YR-212",
+      "name": "Escuadra",
+      "description": "Panel quebrado en ciruela y rosa",
+      "category": "Originales",
+      "image": "assets/img/models/yr-212.png"
+    },
+    {
+      "id": "YR-213",
+      "name": "Celeste",
+      "description": "Canesú claro sobre azul con ribete rojo",
+      "category": "Originales",
+      "featured": true,
+      "image": "assets/img/models/yr-213.png"
+    },
+    {
+      "id": "YR-214",
+      "name": "Espiral",
+      "description": "Onda en espiral sobre azul tinta",
+      "category": "Originales",
+      "image": "assets/img/models/yr-214.png"
+    },
+    {
+      "id": "YR-215",
+      "name": "Carril",
+      "description": "Dos bandas verticales en naranja y ámbar",
+      "category": "Originales",
+      "image": "assets/img/models/yr-215.png"
+    },
+    {
+      "id": "YR-216",
+      "name": "Bicolor",
+      "description": "Dos mitades en turquesa y carbón",
+      "category": "Originales",
+      "image": "assets/img/models/yr-216.png"
+    },
+    {
+      "id": "YR-217",
+      "name": "Tormenta",
+      "description": "Pliegues diagonales plata sobre antracita",
+      "category": "Originales",
+      "image": "assets/img/models/yr-217.png"
+    },
+    {
+      "id": "YR-218",
+      "name": "Contorno",
+      "description": "Contornos angulares en oro y negro",
+      "category": "Originales",
+      "image": "assets/img/models/yr-218.png"
+    },
+    {
+      "id": "YR-219",
+      "name": "Marea Roja",
+      "description": "Corrientes en rosa eléctrico y azul noche",
+      "category": "Originales",
+      "image": "assets/img/models/yr-219.png"
+    },
+    {
+      "id": "YR-220",
+      "name": "Estadio",
+      "description": "Bloques angulares en azul rey con amarillo",
+      "category": "Originales",
+      "image": "assets/img/models/yr-220.png"
+    }
+  ]
+}

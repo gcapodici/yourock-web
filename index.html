@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YouRock · Camisetas sublimadas para tu equipo</title>
+  <meta name="description" content="Camisetas 100% sublimadas para equipos amateur de fútbol, básquet, vóley y más. Con tu nombre, tu número y tus colores.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Big+Shoulders+Display:wght@900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark" aria-label="YouRock, inicio">You<span>Rock</span></a>
+      <nav class="nav" id="site-nav" aria-label="Principal">
+        <a href="modelos.html">Modelos</a>
+        <a href="#como">Cómo trabajamos</a>
+        <a href="#talles">Talles</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="https://www.instagram.com/yourock.sl/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <a class="btn btn-small" data-whatsapp="Hola! Quería consultar por camisetas para mi equipo.">WhatsApp</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero: the shirt is the page's signature piece -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Camisetas para tu equipo, con tu nombre y tu número.</h1>
+          <p class="lead">Fútbol, básquet, vóley o lo que jueguen. Sublimamos el diseño completo, la cosemos y te la entregamos lista para el partido.</p>
+          <a class="btn" href="modelos.html">Ver todos los modelos</a>
+        </div>
+
+        <div class="tryon" aria-label="Probá cómo queda tu camiseta">
+          <div class="tryon-stage">
+            <div class="tryon-shirt" id="tryon-shirt"></div>
+            <p class="tryon-caption" id="tryon-caption"></p>
+          </div>
+          <form class="tryon-controls" id="tryon-form" autocomplete="off">
+            <label>Apellido
+              <input type="text" name="name" maxlength="12" value="GÓMEZ">
+            </label>
+            <label class="field-number">Número
+              <input type="text" name="number" inputmode="numeric" maxlength="2" value="10">
+            </label>
+            <fieldset class="swatches" id="swatches">
+              <legend>Diseño</legend>
+            </fieldset>
+            <a class="btn btn-block" id="tryon-cta">Quiero esta camiseta</a>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="modelos" class="block">
+      <div class="container">
+        <div class="block-head">
+          <h2>Algunos modelos</h2>
+          <p>Todos se adaptan a los colores y el escudo de tu equipo. Pasanos el código del modelo y lo armamos para vos.</p>
+        </div>
+        <ul class="kit-wall" id="kit-wall"></ul>
+        <div class="see-all">
+          <a class="btn" href="modelos.html" id="see-all">Ver todos los modelos</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="como" class="block block-ink">
+      <div class="container">
+        <div class="block-head">
+          <h2>Cómo trabajamos</h2>
+          <p>De la idea a la cancha en cuatro pasos.</p>
+        </div>
+        <ol class="timeline">
+          <li><h3>Nos pasás la idea</h3><p>Elegís un modelo o mandás tu boceto. Pasanos el <strong>escudo</strong>, los <strong>sponsors</strong> y todo lo que quieran sumar al diseño.</p></li>
+          <li><h3>Te mostramos el diseño</h3><p>Armamos la camiseta en digital y la ajustamos hasta que quede como querés. Con el diseño definido, se abona una <strong>seña del 50%</strong>.</p></li>
+          <li><h3>Producimos</h3><p>Sublimamos y cosemos todo con tela deportiva que respira. Tarda entre <strong>25 y 30 días</strong> desde que el diseño está definido y hecha la seña.</p></li>
+          <li><h3>A la cancha</h3><p>Retirás o te la enviamos, lista para el partido.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="talles" class="block">
+      <div class="container">
+        <div class="block-head">
+          <h2>Talles</h2>
+          <p>Todos los diseños son unisex. Medí una remera que te quede bien, apoyada sobre una mesa, y compará.</p>
+        </div>
+        <div class="sizes">
+          <figure class="sizes-guide">
+            <svg viewBox="0 0 220 200" role="img" aria-label="Cómo medir: ancho de axila a axila, alto desde el hombro hasta abajo">
+              <path d="M70 20 L25 42 L10 82 L42 94 L55 76 L55 185 L165 185 L165 76 L178 94 L210 82 L195 42 L150 20 Q110 48 70 20 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+              <line x1="55" y1="100" x2="165" y2="100" stroke="#F5C518" stroke-width="4"/>
+              <line x1="140" y1="24" x2="140" y2="185" stroke="#F5C518" stroke-width="4" stroke-dasharray="6 5"/>
+              <text x="62" y="118" class="guide-label">Ancho</text>
+              <text x="146" y="60" class="guide-label">Alto</text>
+            </svg>
+          </figure>
+          <div class="sizes-tables">
+            <table>
+              <caption>Niños</caption>
+              <thead><tr><th scope="col">Talle</th><th scope="col">Ancho</th><th scope="col">Alto</th></tr></thead>
+              <tbody id="sizes-kids"></tbody>
+            </table>
+            <table>
+              <caption>Adultos</caption>
+              <thead><tr><th scope="col">Talle</th><th scope="col">Ancho</th><th scope="col">Alto</th></tr></thead>
+              <tbody id="sizes-adults"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="preguntas" class="block block-alt">
+      <div class="container faq">
+        <h2>Preguntas</h2>
+        <div>
+          <details><summary>¿Cuántas camisetas tengo que pedir como mínimo?</summary><p>Completar con el mínimo real por pedido.</p></details>
+          <details><summary>¿Cuánto tarda el pedido?</summary><p>Entre 25 y 30 días, contados desde que el diseño está definido y hecha la seña del 50%.</p></details>
+          <details><summary>¿Puedo poner escudo, sponsors, nombres y números?</summary><p>Sí, pasanos el escudo, los sponsors y lo que quieran sumar. Todo va impreso en la sublimación, así que no se despega ni se agrieta con los lavados.</p></details>
+          <details><summary>¿Puedo pedir talles distintos en el mismo pedido?</summary><p>Sí, cada jugador elige el suyo. Nos pasás la lista con apellido, número y talle.</p></details>
+          <details><summary>¿Cómo pago?</summary><p>Con el diseño definido se abona una seña del 50% y arrancamos a producir. El saldo y los medios de pago los coordinamos por WhatsApp.</p></details>
+          <details><summary>¿Hacen envíos?</summary><p>Completar con zonas de entrega y retiro.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="block block-ink closing">
+      <div class="container closing-inner">
+        <h2>¿Armamos la camiseta de tu equipo?</h2>
+        <p>Escribinos con la idea, aunque sea un dibujo en una servilleta. Te respondemos por WhatsApp.</p>
+        <div class="closing-actions">
+          <a class="btn btn-accent" data-whatsapp="Hola! Quiero hacer las camisetas de mi equipo.">Escribir por WhatsApp</a>
+          <a class="link-light" href="https://www.instagram.com/yourock.sl/" target="_blank" rel="noopener">Instagram @yourock.sl</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="wordmark wordmark-small">You<span>Rock</span></span>
+      <a class="footer-ig" href="https://www.instagram.com/yourock.sl/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>@yourock.sl</a>
+      <span>Camisetas sublimadas para equipos. © 2027</span>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-whatsapp="Hola! Quería consultar por camisetas para mi equipo." aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
