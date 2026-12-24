@@ -42,6 +42,7 @@ function showToast(text) {
 function initContact() {
   document.querySelectorAll("[data-contact-name]").forEach((el) => { el.textContent = CONTACT_NAME; });
   document.querySelectorAll(".contact-float").forEach((el) => el.setAttribute("aria-label", `Escribinos por ${CONTACT_NAME}`));
+  document.querySelectorAll(`.contact-float [data-icon="${usesInstagram ? "chat" : "instagram"}"]`).forEach((el) => el.remove());
   if (!usesInstagram) document.querySelectorAll("[data-only-instagram]").forEach((el) => el.remove());
   else document.querySelectorAll("[data-hide-instagram]").forEach((el) => el.remove());
   bindContactLinks();
