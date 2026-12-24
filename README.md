@@ -10,8 +10,8 @@ Abrir http://localhost:8099. Hace falta el servidor porque la página lee los JS
 `serve.py` desactiva el caché del navegador, así los cambios se ven al recargar.
 
 ## Dónde se cambia cada cosa
-- **Número de WhatsApp:** primera línea de `js/main.js`.
-- **Instagram:** `index.html` y `modelos.html` (menú, footer y bloque final).
+- **Canal de contacto:** primeras líneas de `js/main.js`. Hoy es el mensaje directo de Instagram (el mensaje se copia solo al tocar el botón). Cuando haya número de la empresa: `CONTACT_CHANNEL = "whatsapp"` y completar `WHATSAPP_NUMBER`.
+- **Instagram:** usuario en `js/main.js` (`INSTAGRAM_USER`) y links en `index.html` / `modelos.html`.
 - **Páginas:** `index.html` (portada con una selección de modelos) y `modelos.html` (catálogo completo con filtros y buscador).
 - **Modelos de camisetas:** `data/models.json`.
   - `id`: código único (`YR-001` a `YR-220`). No se repite nunca; los nuevos siguen desde `YR-221`.

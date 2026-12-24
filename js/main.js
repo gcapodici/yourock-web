@@ -1,17 +1,58 @@
 // ===== Config (change here) =====
-const WHATSAPP_NUMBER = "549XXXXXXXXXX"; // country code + area code + number, digits only
+// Canal de contacto: "instagram" (mensaje directo) o "whatsapp".
+// Cuando exista el número de la empresa: poner CONTACT_CHANNEL = "whatsapp" y completar WHATSAPP_NUMBER.
+const CONTACT_CHANNEL = "instagram";
+const INSTAGRAM_USER = "yourock.sl";
+const WHATSAPP_NUMBER = ""; // código de país + área + número, solo dígitos (ej: 549266XXXXXXX)
 
 // ===== Helpers =====
 const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const whatsappLink = (msg) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+const usesInstagram = CONTACT_CHANNEL !== "whatsapp" || !WHATSAPP_NUMBER;
+const CONTACT_NAME = usesInstagram ? "Instagram" : "WhatsApp";
+const contactLink = (msg) =>
+  usesInstagram
+    ? `https://ig.me/m/${INSTAGRAM_USER}`
+    : `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
 
-function setWhatsapp(el, msg) {
-  el.href = whatsappLink(msg);
+function setContact(el, msg) {
+  el.href = contactLink(msg);
+  el.dataset.msg = msg;
   el.target = "_blank";
   el.rel = "noopener";
 }
-function bindWhatsappLinks(root = document) {
-  root.querySelectorAll("[data-whatsapp]").forEach((el) => setWhatsapp(el, el.dataset.whatsapp));
+function bindContactLinks(root = document) {
+  root.querySelectorAll("[data-contact]").forEach((el) => setContact(el, el.dataset.contact));
+}
+
+// Instagram no permite pre-escribir el mensaje: lo copiamos para que lo pegue en el chat.
+let toastTimer;
+function showToast(text) {
+  let t = document.getElementById("toast");
+  if (!t) {
+    t = document.createElement("div");
+    t.id = "toast";
+    t.setAttribute("role", "status");
+    document.body.appendChild(t);
+  }
+  t.textContent = text;
+  t.classList.add("is-visible");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("is-visible"), 5000);
+}
+function initContact() {
+  document.querySelectorAll("[data-contact-name]").forEach((el) => { el.textContent = CONTACT_NAME; });
+  document.querySelectorAll(".contact-float").forEach((el) => el.setAttribute("aria-label", `Escribinos por ${CONTACT_NAME}`));
+  if (!usesInstagram) document.querySelectorAll("[data-only-instagram]").forEach((el) => el.remove());
+  else document.querySelectorAll("[data-hide-instagram]").forEach((el) => el.remove());
+  bindContactLinks();
+  if (!usesInstagram) return;
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a[data-msg]");
+    if (!a) return;
+    const msg = a.dataset.msg;
+    const done = () => showToast("Copiamos el mensaje. Pegalo en el chat de Instagram para enviarlo.");
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg).then(done, () => {});
+  });
 }
 
 // ===== Shirt drawing =====
@@ -92,7 +133,7 @@ function renderTryon() {
     : shirtSVG(m, { side: "back", name, number });
   document.getElementById("tryon-caption").innerHTML =
     `<strong>${escapeHtml(m.name)}</strong> <span>${m.id}</span>${m.description ? `<br>${escapeHtml(m.description)}` : ""}`;
-  setWhatsapp(
+  setContact(
     document.getElementById("tryon-cta"),
     photo
       ? `Hola! Quiero hacer camisetas con el modelo ${m.id} (${m.name}).`
@@ -169,7 +210,7 @@ function kitCard(m) {
       </div>
       <div class="kit-actions">
         <button type="button" class="kit-try-link" data-id="${m.id}">${m.pattern ? "Probar con mi apellido" : "Ver en grande"}</button>
-        <a data-whatsapp="Hola! Me interesa el modelo ${m.id} (${m.name}) para mi equipo.">Pedir este</a>
+        <a data-contact="Hola! Me interesa el modelo ${m.id} (${m.name}) para mi equipo.">Pedir este</a>
       </div>
     </li>`;
 }
@@ -181,12 +222,12 @@ function renderKitWall() {
   if (!matches.length) {
     const categoryIsEmpty = wall.category !== "Todos" && !wall.models.some((m) => m.category === wall.category) && !wall.query.trim();
     list.innerHTML = `<li class="kit-empty">${categoryIsEmpty
-      ? `<strong>Estamos preparando esta categoría.</strong> Pronto vas a poder pedir camisetas con diseños de equipos. Si ya tenés uno en mente, <a data-whatsapp="Hola! Quiero una camiseta con el diseño de un equipo.">escribinos</a>.`
+      ? `<strong>Estamos preparando esta categoría.</strong> Pronto vas a poder pedir camisetas con diseños de equipos. Si ya tenés uno en mente, <a data-contact="Hola! Quiero una camiseta con el diseño de un equipo.">escribinos</a>.`
       : `<strong>No encontramos ese modelo.</strong> Probá con otro nombre o con el código completo, por ejemplo YR-045.`}</li>`;
   } else {
     list.innerHTML = visible.map(kitCard).join("");
   }
-  bindWhatsappLinks(list);
+  bindContactLinks(list);
   const more = document.getElementById("load-more");
   if (more) more.hidden = visible.length >= matches.length;
   const count = document.getElementById("result-count");
@@ -263,7 +304,7 @@ function initNav() {
 }
 
 async function init() {
-  bindWhatsappLinks();
+  initContact();
   initNav();
   const catalog = await fetch("data/models.json").then((r) => r.json());
   const all = catalog.models;

@@ -182,7 +182,7 @@ details p { color: var(--tribuna); padding-bottom: 20px; }
 .site-footer { padding: 28px 0; color: var(--tribuna); font-size: var(--fs-sm); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
 
-.wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 20; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--pelota); color: var(--tinta); box-shadow: inset 0 -4px 8px rgba(0,0,0,.12), inset 0 2px 3px rgba(255,255,255,.5), 0 10px 24px rgba(20, 24, 31, .3); }
+.contact-float { position: fixed; right: 20px; bottom: 20px; z-index: 20; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--pelota); color: var(--tinta); box-shadow: inset 0 -4px 8px rgba(0,0,0,.12), inset 0 2px 3px rgba(255,255,255,.5), 0 10px 24px rgba(20, 24, 31, .3); }
 
 /* ===== Responsive ===== */
 @media (max-width: 960px) {
@@ -214,3 +214,7 @@ details p { color: var(--tribuna); padding-bottom: 20px; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Aviso al copiar el mensaje (Instagram) */
+#toast { position: fixed; left: 50%; bottom: 92px; transform: translate(-50%, 16px); z-index: 30; max-width: min(92vw, 420px); padding: 14px 18px; border-radius: 14px; background: var(--tinta); color: var(--linea); font-size: .95rem; box-shadow: 0 14px 34px rgba(20,24,31,.35); opacity: 0; pointer-events: none; transition: opacity .25s ease, transform .25s ease; }
+#toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
