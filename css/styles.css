@@ -172,6 +172,8 @@ details p { color: var(--tribuna); padding-bottom: 20px; }
 /* ===== Closing ===== */
 .closing-inner { display: grid; gap: 20px; justify-items: start; }
 .closing h2 { font-size: var(--fs-xl); max-width: 14ch; line-height: 1.02; }
+.about-text { display: grid; gap: 14px; max-width: 58ch; }
+.about-text strong { color: var(--linea); font-weight: 600; }
 .closing p { color: #B7BECB; font-size: var(--fs-md); }
 .closing-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 8px; }
 .link-light { color: var(--linea); font-weight: 500; text-underline-offset: 4px; }
